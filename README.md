@@ -1,3 +1,7 @@
+<img width="900" alt="AirportRent application interface" src="https://github.com/user-attachments/assets/b1333b3c-0427-4eaa-a01f-44cb7b869ea9" />
+
+<img width="700" alt="AirportRent booking and pricing results" src="https://github.com/user-attachments/assets/69dc4e1e-2c4d-48e9-ac62-a30298e63a97" />
+
 # CSV Data Quality Auditor — Python Portfolio Project
 
 A small, runnable **personal portfolio demonstration** built with Python, Pandas, NumPy and Matplotlib. It checks a transaction CSV for common data problems and creates an HTML report, a chart, a machine-readable summary and a list of problematic rows.
